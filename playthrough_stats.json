@@ -1705,5 +1705,10 @@
         "1920x1080": {
             "validation_result": true
         }
+    },
+    "playthroughs/spa_pits#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true
+        }
     }
 }
