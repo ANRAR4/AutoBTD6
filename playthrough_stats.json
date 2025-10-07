@@ -1648,5 +1648,39 @@
         "1920x1080": {
             "validation_result": true
         }
+    },
+    "playthroughs/lotus_island#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "medium": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    525.6021857261658
+                ]
+            },
+            "military_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    525.5503315925598
+                ]
+            },
+            "apopalypse": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    468.7668526172638
+                ]
+            },
+            "reverse": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    578.7755136489868
+                ]
+            }
+        },
+        "version": 50.0
     }
 }
