@@ -1700,5 +1700,10 @@
         "1920x1080": {
             "validation_result": true
         }
+    },
+    "playthroughs/middle_of_the_road#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true
+        }
     }
 }
