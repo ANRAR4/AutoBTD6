@@ -1682,5 +1682,18 @@
             }
         },
         "version": 50.0
+    },
+    "own_playthroughs/underground#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "military_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    511.56803846359253
+                ]
+            }
+        },
+        "version": 50.0
     }
 }
