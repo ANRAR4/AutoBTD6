@@ -1813,5 +1813,495 @@
         "1920x1080": {
             "validation_result": true
         }
+    },
+    "playthroughs/lotus_island#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "medium": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    525.6021857261658
+                ]
+            },
+            "military_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    525.5503315925598
+                ]
+            },
+            "apopalypse": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    468.7668526172638
+                ]
+            },
+            "reverse": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    578.7755136489868
+                ]
+            }
+        },
+        "version": 50.0
+    },
+    "playthroughs/underground#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "military_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    511.56803846359253
+                ]
+            }
+        },
+        "version": 50.0
+    },
+    "playthroughs/in_the_loop#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true
+        }
+    },
+    "playthroughs/middle_of_the_road#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true
+        }
+    },
+    "playthroughs/spa_pits#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true
+        }
+    },
+    "playthroughs/tinkerton#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true
+        }
+    },
+    "playthroughs/tree_stump#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true
+        }
+    },
+    "playthroughs/town_center#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true
+        }
+    },
+    "playthroughs/one_two_tree#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true
+        }
+    },
+    "playthroughs/scrapyard#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true
+        }
+    },
+    "playthroughs/the_cabin#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true
+        }
+    },
+    "playthroughs/resort#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true
+        }
+    },
+    "playthroughs/skates#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true
+        }
+    },
+    "playthroughs/candy_falls#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true
+        }
+    },
+    "playthroughs/winter_park#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true
+        }
+    },
+    "playthroughs/carved#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true
+        }
+    },
+    "playthroughs/park_path#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true
+        }
+    },
+    "playthroughs/alpine_run#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true
+        }
+    },
+    "playthroughs/frozen_over#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true
+        }
+    },
+    "playthroughs/cubism#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true
+        }
+    },
+    "playthroughs/four_circles#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true
+        }
+    },
+    "playthroughs/hedge#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true
+        }
+    },
+    "playthroughs/end_of_the_road#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true
+        }
+    },
+    "playthroughs/high_finance#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": false,
+            "medium": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    569.0870151519775
+                ]
+            },
+            "reverse": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    563.921225309372
+                ]
+            },
+            "military_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    555.9856040477753
+                ]
+            },
+            "apopalypse": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    444.129056930542
+                ]
+            }
+        },
+        "version": 50.0
+    },
+    "playthroughs/spillway#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "military_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    563.3730475902557
+                ]
+            },
+            "reverse": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    558.5650732517242
+                ]
+            },
+            "apopalypse": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    446.50526785850525
+                ]
+            }
+        },
+        "version": 50.0
+    },
+    "playthroughs/quiet_street#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "military_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    548.8247196674347
+                ]
+            },
+            "apopalypse": {
+                "attempts": 2,
+                "wins": 1,
+                "win_times": [
+                    467.0040888786316
+                ]
+            },
+            "reverse": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    543.1860451698303
+                ]
+            }
+        },
+        "version": 50.0
+    },
+    "playthroughs/bloonarius_prime#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "reverse": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    526.6278731822968
+                ]
+            },
+            "military_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    513.6876244544983
+                ]
+            },
+            "apopalypse": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    482.32865381240845
+                ]
+            }
+        },
+        "version": 50.0
+    },
+    "playthroughs/firing_range#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "military_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    534.9597632884979
+                ]
+            },
+            "apopalypse": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    413.4729356765747
+                ]
+            },
+            "reverse": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    561.3101029396057
+                ]
+            }
+        },
+        "version": 50.0
+    },
+    "playthroughs/erosion#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": false,
+            "medium": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    513.3197708129883
+                ]
+            },
+            "military_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    507.2360460758209
+                ]
+            },
+            "apopalypse": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    447.0199751853943
+                ]
+            },
+            "reverse": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    509.8444392681122
+                ]
+            }
+        },
+        "version": 50.0
+    },
+    "playthroughs/bazaar#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "medium": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    562.5625460147858
+                ]
+            },
+            "military_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    565.8323791027069
+                ]
+            },
+            "apopalypse": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    465.8002746105194
+                ]
+            },
+            "reverse": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    567.1022033691406
+                ]
+            }
+        },
+        "version": 50.0
+    },
+    "playthroughs/dark_path#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "medium": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    500.19007182121277
+                ]
+            },
+            "military_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    499.26024055480957
+                ]
+            },
+            "reverse": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    489.18211793899536
+                ]
+            },
+            "apopalypse": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    515.4957499504089
+                ]
+            }
+        },
+        "version": 50.0
+    },
+    "playthroughs/midnight_mansion#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "medium": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    514.8734948635101
+                ]
+            },
+            "military_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    515.4624259471893
+                ]
+            },
+            "reverse": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    554.5422620773315
+                ]
+            }
+        },
+        "version": 50.0
+    },
+    "playthroughs/peninsula#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "easy": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    306.0333173274994
+                ]
+            },
+            "military_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    521.7602071762085
+                ]
+            },
+            "reverse": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    499.05647110939026
+                ]
+            }
+        },
+        "version": 50.0
+    },
+    "playthroughs/cornfield#military_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "medium": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    633.4836375713348
+                ]
+            },
+            "military_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    634.1025826931
+                ]
+            },
+            "reverse": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    583.5323057174683
+                ]
+            }
+        },
+        "version": 50.0
+    },
+    "playthroughs/cornfield#apopalypse#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "apopalypse": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    456.95666551589966
+                ]
+            }
+        },
+        "version": 50.0
     }
 }
