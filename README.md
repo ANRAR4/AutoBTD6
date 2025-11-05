@@ -9,7 +9,7 @@ Additionally the scripts allow you to record your own playthroughs to a textual 
 
 The scripts have only been tested on Windows.
 
-The config files (list of maps, monkey upgrade costs) are currently set up for **Bloons TD6 v<span id="version">50.0</span>**.
+The config files (list of maps, monkey upgrade costs) are currently set up for **Bloons TD6 v<span id="version">51.0</span>**.
 <br>
 If Ninja Kiwi releases a new major version of Bloons TD6 and the repository is outdated you can easily update it yourself.
 <br>
@@ -214,11 +214,12 @@ The `map` parameter can be one of the following:
 
 - `monkey_meadow`
 - `in_the_loop`
-- `middle_of_the_road`
+- `three_mines_round`
 - `spa_pits`
 - `tinkerton`
 - `tree_stump`
 - `town_center`
+- `middle_of_the_road`
 - `one_two_tree`
 - `scrapyard`
 - `the_cabin`
@@ -510,9 +511,9 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr style="border-top: 2px solid white">
 	<th>Monkey meadow</th>
-	<td rowspan=24>beginner</th>
-		<td><a href="playthroughs%2Fmonkey_meadow%23chimps%231920x1080.btd6" title="required monkeys: druid(1-3-0), heli(5-2-0), ice(2-0-5), dart(0-2-5)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fmonkey_meadow%23double_hp_moabs%231920x1080%23noMK%23noLL.btd6" title="required monkeys: heli(5-2-0), ace(4-0-0)"><i>supported, Sauda, military monkeys only, native: 1920x1080, tested for: 1920x1080, 2560x1440</i></a><br><br><a href="playthroughs%2Fmonkey_meadow%23easy%232560x1440%23noMK%23noLL.btd6" title="required monkeys: engineer(4-2-0)">supported, Sauda, engineer only, support monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</a><br><br><a href="playthroughs%2Fmonkey_meadow%23half_cash%231920x1080%23noMK.btd6" title="required monkeys: tack(0-2-2), boomerang(4-0-2), bomb(0-3-0), dart(0-2-5), ice(2-0-0)"><i>supported, Sauda, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080, 2560x1440</i></a><br><br><a href="playthroughs%2Fmonkey_meadow%23hard%232560x1440%23noMK%23noLL.btd6" title="required monkeys: engineer(4-2-5)"><i>supported, Etienne, engineer only, support monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fmonkey_meadow%23impoppable%231920x1080%23noMK%23noLL.btd6" title="required monkeys: ninja(2-0-5), wizard(5-0-2), druid(1-5-0)"><i>supported, Captain_churchill, magic monkeys only, native: 1920x1080, tested for: 1920x1080, 2560x1440</i></a></td>
-		<td><a href="playthroughs%2Fmonkey_meadow%23half_cash%231920x1080%23noMK.btd6" title="required monkeys: tack(0-2-2), boomerang(4-0-2), bomb(0-3-0), dart(0-2-5), ice(2-0-0)"><i>supported, Sauda, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080, 2560x1440</i></a></td>
+	<td rowspan=25>beginner</th>
+		<td><a href="playthroughs%2Fmonkey_meadow%23chimps%231920x1080.btd6" title="required monkeys: druid(1-3-0), heli(5-2-0), ice(2-0-5), dart(0-2-5)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fmonkey_meadow%23double_hp_moabs%231920x1080%23noMK%23noLL.btd6" title="required monkeys: heli(5-2-0), ace(4-0-0)"><i>supported, Sauda, military monkeys only, native: 1920x1080, tested for: 1920x1080, 2560x1440</i></a><br><br><a href="playthroughs%2Fmonkey_meadow%23easy%232560x1440%23noMK%23noLL.btd6" title="required monkeys: engineer(4-2-0)">supported, Sauda, engineer only, support monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</a><br><br><a href="playthroughs%2Fmonkey_meadow%23half_cash%231920x1080%23noMK.btd6" title="required monkeys: tack(0-2-2), boomerang(4-0-2), bomb(0-3-0), dart(0-2-5), ice(2-0-0)"><i>supported, Sauda, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080, 2560x1440</i></a><br><br><a href="playthroughs%2Fmonkey_meadow%23hard%232560x1440%23noMK%23noLL.btd6" title="required monkeys: engineer(4-2-5)"><i>supported, Etienne, engineer only, support monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fmonkey_meadow%23impoppable%231920x1080%23noMK%23noLL.btd6" title="required monkeys: ninja(2-0-5), wizard(5-0-2), druid(1-5-0)"><i>supported, Captain_churchill, magic monkeys only, native: 1920x1080, tested for: 1920x1080, 2560x1440</i></a><br><br><a href="playthroughs%2Fmonkey_meadow%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fmonkey_meadow%23half_cash%231920x1080%23noMK.btd6" title="required monkeys: tack(0-2-2), boomerang(4-0-2), bomb(0-3-0), dart(0-2-5), ice(2-0-0)"><i>supported, Sauda, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080, 2560x1440</i></a><br><br><a href="playthroughs%2Fmonkey_meadow%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td><a href="playthroughs%2Fmonkey_meadow%23deflation%232560x1440%23noMK%23ninjaOnly%23noLL.btd6" title="required monkeys: ninja(4-0-4)">supported, Sauda, ninja only, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</a></td>
 		<td><a href="playthroughs%2Fmonkey_meadow%23chimps%231920x1080.btd6" title="required monkeys: druid(1-3-0), heli(5-2-0), ice(2-0-5), dart(0-2-5)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fmonkey_meadow%23double_hp_moabs%231920x1080%23noMK%23noLL.btd6" title="required monkeys: heli(5-2-0), ace(4-0-0)"><i>supported, Sauda, military monkeys only, native: 1920x1080, tested for: 1920x1080, 2560x1440</i></a><br><br><a href="playthroughs%2Fmonkey_meadow%23half_cash%231920x1080%23noMK.btd6" title="required monkeys: tack(0-2-2), boomerang(4-0-2), bomb(0-3-0), dart(0-2-5), ice(2-0-0)"><i>supported, Sauda, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080, 2560x1440</i></a><br><br><a href="playthroughs%2Fmonkey_meadow%23hard%232560x1440%23noMK%23noLL.btd6" title="required monkeys: engineer(4-2-5)"><i>supported, Etienne, engineer only, support monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fmonkey_meadow%23impoppable%231920x1080%23noMK%23noLL.btd6" title="required monkeys: ninja(2-0-5), wizard(5-0-2), druid(1-5-0)"><i>supported, Captain_churchill, magic monkeys only, native: 1920x1080, tested for: 1920x1080, 2560x1440</i></a></td>
 		<td><a href="playthroughs%2Fmonkey_meadow%23double_hp_moabs%231920x1080%23noMK%23noLL.btd6" title="required monkeys: heli(5-2-0), ace(4-0-0)"><i>supported, Sauda, military monkeys only, native: 1920x1080, tested for: 1920x1080, 2560x1440</i></a></td>
@@ -529,8 +530,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>In the loop</th>
-		<td><a href="playthroughs%2Fin_the_loop%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fin_the_loop%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fin_the_loop%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fin_the_loop%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fin_the_loop%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -546,27 +547,27 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 		<td></td>
 	</tr>
 	<tr>
-	<th>Middle of the road</th>
-		<td><a href="playthroughs%2Fmiddle_of_the_road%23chimps%231920x1080.btd6" title="required monkeys: sniper(0-0-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
-		<td></td>
-		<td><a href="playthroughs%2Fmiddle_of_the_road%23chimps%231920x1080.btd6" title="required monkeys: sniper(0-0-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td><a href="playthroughs%2Fmiddle_of_the_road%23chimps%231920x1080.btd6" title="required monkeys: sniper(0-0-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
+	<th>Three mines round</th>
+		<td><a href="playthroughs%2Fthree_mines_round%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fthree_mines_round%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td></td>
 		<td></td>
 		<td></td>
 		<td></td>
-		<td><a href="playthroughs%2Fmiddle_of_the_road%23chimps%231920x1080.btd6" title="required monkeys: sniper(0-0-0), heli(5-0-5), village(2-3-0), glue(0-2-4)">with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</a></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
 		<td></td>
 	</tr>
 	<tr>
 	<th>Spa Pits</th>
-		<td><a href="playthroughs%2Fspa_pits%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fspa_pits%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fspa_pits%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fspa_pits%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fspa_pits%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -583,8 +584,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Tinkerton</th>
-		<td><a href="playthroughs%2Ftinkerton%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Ftinkerton%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Ftinkerton%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Ftinkerton%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Ftinkerton%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -601,8 +602,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Tree stump</th>
-		<td><a href="playthroughs%2Ftree_stump%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Ftree_stump%23easy%232560x1440%23noMK%23ninjaOnly%23noLL.btd6" title="required monkeys: ninja(4-0-4)">supported, -, ninja only, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</a></td>
-		<td></td>
+		<td><a href="playthroughs%2Ftree_stump%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Ftree_stump%23easy%232560x1440%23noMK%23ninjaOnly%23noLL.btd6" title="required monkeys: ninja(4-0-4)">supported, -, ninja only, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</a><br><br><a href="playthroughs%2Ftree_stump%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Ftree_stump%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Ftree_stump%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -619,8 +620,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Town center</th>
-		<td><a href="playthroughs%2Ftown_center%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Ftown_center%23easy%232560x1440%23noMK%23noLL.btd6" title="required monkeys: boomerang(4-0-2), wizard(0-2-4), bomb(2-4-0)">supported, -, native: 2560x1440, tested for: 2560x1440, 1920x1080</a></td>
-		<td></td>
+		<td><a href="playthroughs%2Ftown_center%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Ftown_center%23easy%232560x1440%23noMK%23noLL.btd6" title="required monkeys: boomerang(4-0-2), wizard(0-2-4), bomb(2-4-0)">supported, -, native: 2560x1440, tested for: 2560x1440, 1920x1080</a><br><br><a href="playthroughs%2Ftown_center%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Ftown_center%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Ftown_center%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -636,9 +637,27 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 		<td></td>
 	</tr>
 	<tr>
-	<th>One two tree</th>
-		<td><a href="playthroughs%2Fone_two_tree%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-0-2), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
+	<th>Middle of the road</th>
+		<td><a href="playthroughs%2Fmiddle_of_the_road%23chimps%231920x1080.btd6" title="required monkeys: sniper(0-0-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fmiddle_of_the_road%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fmiddle_of_the_road%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
+		<td><a href="playthroughs%2Fmiddle_of_the_road%23chimps%231920x1080.btd6" title="required monkeys: sniper(0-0-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td><a href="playthroughs%2Fmiddle_of_the_road%23chimps%231920x1080.btd6" title="required monkeys: sniper(0-0-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td><a href="playthroughs%2Fmiddle_of_the_road%23chimps%231920x1080.btd6" title="required monkeys: sniper(0-0-0), heli(5-0-5), village(2-3-0), glue(0-2-4)">with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</a></td>
+		<td></td>
+	</tr>
+	<tr>
+	<th>One two tree</th>
+		<td><a href="playthroughs%2Fone_two_tree%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-0-2), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fone_two_tree%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fone_two_tree%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fone_two_tree%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-0-2), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -655,8 +674,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Scrapyard</th>
-		<td><a href="playthroughs%2Fscrapyard%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fscrapyard%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fscrapyard%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fscrapyard%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fscrapyard%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -673,8 +692,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>The cabin</th>
-		<td><a href="playthroughs%2Fthe_cabin%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-0-2), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 1920x1080, 2560x1440</i></a><br><br><a href="playthroughs%2Fthe_cabin%23easy%232560x1440%23noMK%23ninjaOnly%23noLL.btd6" title="required monkeys: ninja(4-0-4)">supported, -, ninja only, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fthe_cabin%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-0-2), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 1920x1080, 2560x1440</i></a><br><br><a href="playthroughs%2Fthe_cabin%23easy%232560x1440%23noMK%23ninjaOnly%23noLL.btd6" title="required monkeys: ninja(4-0-4)">supported, -, ninja only, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</a><br><br><a href="playthroughs%2Fthe_cabin%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fthe_cabin%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fthe_cabin%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-0-2), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 1920x1080, 2560x1440</i></a></td>
 		<td></td>
@@ -691,8 +710,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Resort</th>
-		<td><a href="playthroughs%2Fresort%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fresort%23easy%232560x1440%23noMK%23ninjaOnly%23noLL.btd6" title="required monkeys: ninja(4-0-4)">supported, -, ninja only, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</a><br><br><a href="playthroughs%2Fresort%23hard%232560x1440%23noMK%23noLL.btd6" title="required monkeys: buccaneer(5-4-0), ninja(2-0-4)"><i>supported, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fresort%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fresort%23easy%232560x1440%23noMK%23ninjaOnly%23noLL.btd6" title="required monkeys: ninja(4-0-4)">supported, -, ninja only, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</a><br><br><a href="playthroughs%2Fresort%23hard%232560x1440%23noMK%23noLL.btd6" title="required monkeys: buccaneer(5-4-0), ninja(2-0-4)"><i>supported, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fresort%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fresort%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fresort%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fresort%23hard%232560x1440%23noMK%23noLL.btd6" title="required monkeys: buccaneer(5-4-0), ninja(2-0-4)"><i>supported, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -709,8 +728,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Skates</th>
-		<td><a href="playthroughs%2Fskates%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fskates%23easy%232560x1440%23noMK%23ninjaOnly%23noLL.btd6" title="required monkeys: ninja(4-0-4)">supported, -, ninja only, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fskates%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fskates%23easy%232560x1440%23noMK%23ninjaOnly%23noLL.btd6" title="required monkeys: ninja(4-0-4)">supported, -, ninja only, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</a><br><br><a href="playthroughs%2Fskates%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fskates%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fskates%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -727,8 +746,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Lotus island</th>
-		<td><a href="playthroughs%2Flotus_island%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Flotus_island%23easy%232560x1440%23noMK%23ninjaOnly%23noLL.btd6" title="required monkeys: ninja(4-0-4)">supported, -, ninja only, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</a></td>
-		<td></td>
+		<td><a href="playthroughs%2Flotus_island%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Flotus_island%23easy%232560x1440%23noMK%23ninjaOnly%23noLL.btd6" title="required monkeys: ninja(4-0-4)">supported, -, ninja only, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</a><br><br><a href="playthroughs%2Flotus_island%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Flotus_island%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Flotus_island%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -745,8 +764,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Candy falls</th>
-		<td><a href="playthroughs%2Fcandy_falls%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fcandy_falls%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcandy_falls%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fcandy_falls%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fcandy_falls%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -763,8 +782,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Winter park</th>
-		<td><a href="playthroughs%2Fwinter_park%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fwinter_park%23easy%232560x1440%23noMK%23ninjaOnly%23noLL.btd6" title="required monkeys: ninja(4-0-4)">supported, -, ninja only, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fwinter_park%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fwinter_park%23easy%232560x1440%23noMK%23ninjaOnly%23noLL.btd6" title="required monkeys: ninja(4-0-4)">supported, -, ninja only, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</a><br><br><a href="playthroughs%2Fwinter_park%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fwinter_park%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fwinter_park%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -781,8 +800,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Carved</th>
-		<td><a href="playthroughs%2Fcarved%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcarved%23easy%232560x1440%23noMK%23ninjaOnly%23noLL.btd6" title="required monkeys: ninja(4-0-4)">supported, -, ninja only, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fcarved%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcarved%23easy%232560x1440%23noMK%23ninjaOnly%23noLL.btd6" title="required monkeys: ninja(4-0-4)">supported, -, ninja only, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</a><br><br><a href="playthroughs%2Fcarved%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fcarved%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fcarved%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -799,8 +818,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Park path</th>
-		<td><a href="playthroughs%2Fpark_path%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fpark_path%23hard%232560x1440%23noMK%23noLL.btd6" title="required monkeys: buccaneer(5-4-0), ninja(2-0-4), heli(3-0-2), druid(3-1-0)"><i>supported, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fpark_path%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fpark_path%23hard%232560x1440%23noMK%23noLL.btd6" title="required monkeys: buccaneer(5-4-0), ninja(2-0-4), heli(3-0-2), druid(3-1-0)"><i>supported, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fpark_path%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fpark_path%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fpark_path%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fpark_path%23hard%232560x1440%23noMK%23noLL.btd6" title="required monkeys: buccaneer(5-4-0), ninja(2-0-4), heli(3-0-2), druid(3-1-0)"><i>supported, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -817,8 +836,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Alpine run</th>
-		<td><a href="playthroughs%2Falpine_run%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Falpine_run%23easy%232560x1440%23noMK%23ninjaOnly%23noLL.btd6" title="required monkeys: ninja(4-0-4)">supported, -, ninja only, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</a></td>
-		<td></td>
+		<td><a href="playthroughs%2Falpine_run%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Falpine_run%23easy%232560x1440%23noMK%23ninjaOnly%23noLL.btd6" title="required monkeys: ninja(4-0-4)">supported, -, ninja only, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</a><br><br><a href="playthroughs%2Falpine_run%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Falpine_run%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Falpine_run%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -835,8 +854,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Frozen over</th>
-		<td><a href="playthroughs%2Ffrozen_over%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Ffrozen_over%23double_hp_moabs%232560x1440%23noMK.btd6" title="required monkeys: engineer(4-2-0), sniper(4-0-2), heli(4-0-3), buccaneer(5-2-0)"><i>supported, Etienne, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Ffrozen_over%23half_cash%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: tack(4-0-2), buccaneer(4-2-0), village(1-2-0), heli(3-0-2), sniper(4-0-2)"><i>supported, Sauda, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Ffrozen_over%23magic_monkeys_only%232560x1440%23noMK.btd6" title="required monkeys: ninja(4-0-4), druid(3-0-2), super(3-2-0), wizard(0-2-5)"><i>supported, Etienne, magic monkeys only, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Ffrozen_over%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Ffrozen_over%23double_hp_moabs%232560x1440%23noMK.btd6" title="required monkeys: engineer(4-2-0), sniper(4-0-2), heli(4-0-3), buccaneer(5-2-0)"><i>supported, Etienne, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Ffrozen_over%23half_cash%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: tack(4-0-2), buccaneer(4-2-0), village(1-2-0), heli(3-0-2), sniper(4-0-2)"><i>supported, Sauda, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Ffrozen_over%23magic_monkeys_only%232560x1440%23noMK.btd6" title="required monkeys: ninja(4-0-4), druid(3-0-2), super(3-2-0), wizard(0-2-5)"><i>supported, Etienne, magic monkeys only, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Ffrozen_over%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Ffrozen_over%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Ffrozen_over%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Ffrozen_over%23double_hp_moabs%232560x1440%23noMK.btd6" title="required monkeys: engineer(4-2-0), sniper(4-0-2), heli(4-0-3), buccaneer(5-2-0)"><i>supported, Etienne, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Ffrozen_over%23half_cash%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: tack(4-0-2), buccaneer(4-2-0), village(1-2-0), heli(3-0-2), sniper(4-0-2)"><i>supported, Sauda, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Ffrozen_over%23magic_monkeys_only%232560x1440%23noMK.btd6" title="required monkeys: ninja(4-0-4), druid(3-0-2), super(3-2-0), wizard(0-2-5)"><i>supported, Etienne, magic monkeys only, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -853,8 +872,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Cubism</th>
-		<td><a href="playthroughs%2Fcubism%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcubism%23double_hp_moabs%232560x1440%23noMK%23noLL.btd6" title="required monkeys: tack(4-0-2), ninja(2-0-4), heli(4-0-3)"><i>supported, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcubism%23half_cash%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: tack(4-0-2), buccaneer(4-2-0), village(4-2-0), sniper(4-0-2)"><i>supported, Sauda, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcubism%23magic_monkeys_only%232560x1440%23noMK.btd6" title="required monkeys: wizard(0-4-4), druid(4-0-2), ninja(4-0-4), alchemist(0-2-5)"><i>supported, -, magic monkeys only, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fcubism%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcubism%23double_hp_moabs%232560x1440%23noMK%23noLL.btd6" title="required monkeys: tack(4-0-2), ninja(2-0-4), heli(4-0-3)"><i>supported, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcubism%23half_cash%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: tack(4-0-2), buccaneer(4-2-0), village(4-2-0), sniper(4-0-2)"><i>supported, Sauda, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcubism%23magic_monkeys_only%232560x1440%23noMK.btd6" title="required monkeys: wizard(0-4-4), druid(4-0-2), ninja(4-0-4), alchemist(0-2-5)"><i>supported, -, magic monkeys only, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcubism%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fcubism%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fcubism%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcubism%23double_hp_moabs%232560x1440%23noMK%23noLL.btd6" title="required monkeys: tack(4-0-2), ninja(2-0-4), heli(4-0-3)"><i>supported, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcubism%23half_cash%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: tack(4-0-2), buccaneer(4-2-0), village(4-2-0), sniper(4-0-2)"><i>supported, Sauda, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcubism%23magic_monkeys_only%232560x1440%23noMK.btd6" title="required monkeys: wizard(0-4-4), druid(4-0-2), ninja(4-0-4), alchemist(0-2-5)"><i>supported, -, magic monkeys only, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -871,8 +890,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Four circles</th>
-		<td><a href="playthroughs%2Ffour_circles%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Ffour_circles%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Ffour_circles%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Ffour_circles%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Ffour_circles%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -889,8 +908,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Hedge</th>
-		<td><a href="playthroughs%2Fhedge%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fhedge%23easy%232560x1440%23noMK%23ninjaOnly%23noLL.btd6" title="required monkeys: ninja(4-0-4)">supported, -, ninja only, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fhedge%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fhedge%23easy%232560x1440%23noMK%23ninjaOnly%23noLL.btd6" title="required monkeys: ninja(4-0-4)">supported, -, ninja only, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</a><br><br><a href="playthroughs%2Fhedge%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fhedge%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fhedge%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -907,8 +926,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>End of the road</th>
-		<td><a href="playthroughs%2Fend_of_the_road%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fend_of_the_road%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fend_of_the_road%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fend_of_the_road%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fend_of_the_road%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -925,8 +944,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Logs</th>
-		<td><a href="playthroughs%2Flogs%23chimps%232560x1440%23noMK%23noLL.btd6" title="required monkeys: buccaneer(5-2-0), ninja(0-0-1), heli(4-0-3), ice(2-0-5), glue(5-0-2)"><i>supported, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Flogs%23easy%232560x1440%23noMK%23buccaneerOnly%23noLL.btd6" title="required monkeys: buccaneer(0-4-2)">supported, -, buccaneer only, military monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</a><br><br><a href="playthroughs%2Flogs%23impoppable%232560x1440%23noMK%23noLL.btd6" title="required monkeys: druid(2-5-0), village(5-2-0), dart(0-2-5), alchemist(4-0-2), tack(5-0-2)"><i>supported, Quincy, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Flogs%23chimps%232560x1440%23noMK%23noLL.btd6" title="required monkeys: buccaneer(5-2-0), ninja(0-0-1), heli(4-0-3), ice(2-0-5), glue(5-0-2)"><i>supported, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Flogs%23easy%232560x1440%23noMK%23buccaneerOnly%23noLL.btd6" title="required monkeys: buccaneer(0-4-2)">supported, -, buccaneer only, military monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</a><br><br><a href="playthroughs%2Flogs%23impoppable%232560x1440%23noMK%23noLL.btd6" title="required monkeys: druid(2-5-0), village(5-2-0), dart(0-2-5), alchemist(4-0-2), tack(5-0-2)"><i>supported, Quincy, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Flogs%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Flogs%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Flogs%23chimps%232560x1440%23noMK%23noLL.btd6" title="required monkeys: buccaneer(5-2-0), ninja(0-0-1), heli(4-0-3), ice(2-0-5), glue(5-0-2)"><i>supported, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Flogs%23impoppable%232560x1440%23noMK%23noLL.btd6" title="required monkeys: druid(2-5-0), village(5-2-0), dart(0-2-5), alchemist(4-0-2), tack(5-0-2)"><i>supported, Quincy, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -944,8 +963,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	<tr style="border-top: 2px solid white">
 	<th>Lost crevasse</th>
 	<td rowspan=24>intermediate</th>
-		<td><a href="playthroughs%2Flost_crevasse%23chimps%231920x1080.btd6" title="required monkeys: desperado(0-0-0), tack(2-0-5), druid(1-3-0), ice(5-2-5), sniper(0-1-0), village(4-3-2), alchemist(5-0-0), mermonkey(4-2-0)"><i>with MK, Silas, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Flost_crevasse%23impoppable%231920x1080.btd6" title="required monkeys: desperado(0-0-0), tack(2-0-5), druid(1-3-0), ice(5-2-5), sniper(0-1-0), village(4-2-0), alchemist(5-0-1), mermonkey(4-2-0)"><i>with MK, Silas, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Flost_crevasse%23chimps%231920x1080.btd6" title="required monkeys: desperado(0-0-0), tack(2-0-5), druid(1-3-0), ice(5-2-5), sniper(0-1-0), village(4-3-2), alchemist(5-0-0), mermonkey(4-2-0)"><i>with MK, Silas, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Flost_crevasse%23impoppable%231920x1080.btd6" title="required monkeys: desperado(0-0-0), tack(2-0-5), druid(1-3-0), ice(5-2-5), sniper(0-1-0), village(4-2-0), alchemist(5-0-1), mermonkey(4-2-0)"><i>with MK, Silas, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Flost_crevasse%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Flost_crevasse%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Flost_crevasse%23chimps%231920x1080.btd6" title="required monkeys: desperado(0-0-0), tack(2-0-5), druid(1-3-0), ice(5-2-5), sniper(0-1-0), village(4-3-2), alchemist(5-0-0), mermonkey(4-2-0)"><i>with MK, Silas, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Flost_crevasse%23impoppable%231920x1080.btd6" title="required monkeys: desperado(0-0-0), tack(2-0-5), druid(1-3-0), ice(5-2-5), sniper(0-1-0), village(4-2-0), alchemist(5-0-1), mermonkey(4-2-0)"><i>with MK, Silas, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -962,8 +981,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Luminous Cove</th>
-		<td><a href="playthroughs%2Fluminous_cove%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fluminous_cove%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fluminous_cove%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fluminous_cove%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fluminous_cove%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -980,8 +999,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Sulfur springs</th>
-		<td><a href="playthroughs%2Fsulfur_springs%23chimps%231920x1080.btd6" title="required monkeys: buccaneer(5-0-2), sub(2-0-4), village(4-2-0), bomb(5-2-5)"><i>with MK, Striker_jones, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fsulfur_springs%23chimps%231920x1080.btd6" title="required monkeys: buccaneer(5-0-2), sub(2-0-4), village(4-2-0), bomb(5-2-5)"><i>with MK, Striker_jones, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fsulfur_springs%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fsulfur_springs%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fsulfur_springs%23chimps%231920x1080.btd6" title="required monkeys: buccaneer(5-0-2), sub(2-0-4), village(4-2-0), bomb(5-2-5)"><i>with MK, Striker_jones, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -998,8 +1017,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Water park</th>
-		<td><a href="playthroughs%2Fwater_park%23chimps%231920x1080.btd6" title="required monkeys: druid(0-3-0), sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Obyn_greenfoot, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fwater_park%23chimps%231920x1080.btd6" title="required monkeys: druid(0-3-0), sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Obyn_greenfoot, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fwater_park%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fwater_park%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fwater_park%23chimps%231920x1080.btd6" title="required monkeys: druid(0-3-0), sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Obyn_greenfoot, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1016,8 +1035,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Polyphemus</th>
-		<td><a href="playthroughs%2Fpolyphemus%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fpolyphemus%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fpolyphemus%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fpolyphemus%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fpolyphemus%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1034,8 +1053,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Covered garden</th>
-		<td></td>
-		<td></td>
+		<td><a href="playthroughs%2Fcovered_garden%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fcovered_garden%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -1052,8 +1071,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Quarry</th>
-		<td><a href="playthroughs%2Fquarry%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fquarry%23magic_monkeys_only%232560x1440%23noMK%23noLL.btd6" title="required monkeys: wizard(4-2-5)"><i>supported, Sauda, wizard only, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fquarry%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fquarry%23magic_monkeys_only%232560x1440%23noMK%23noLL.btd6" title="required monkeys: wizard(4-2-5)"><i>supported, Sauda, wizard only, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fquarry%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fquarry%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fquarry%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fquarry%23magic_monkeys_only%232560x1440%23noMK%23noLL.btd6" title="required monkeys: wizard(4-2-5)"><i>supported, Sauda, wizard only, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1070,8 +1089,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Quiet street</th>
-		<td><a href="playthroughs%2Fquiet_street%23magic_monkeys_only%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: wizard(4-2-5), super(3-2-0)"><i>supported, Sauda, magic monkeys only, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fquiet_street%23magic_monkeys_only%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: wizard(4-2-5), super(3-2-0)"><i>supported, Sauda, magic monkeys only, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fquiet_street%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fquiet_street%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fquiet_street%23magic_monkeys_only%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: wizard(4-2-5), super(3-2-0)"><i>supported, Sauda, magic monkeys only, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1088,8 +1107,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Bloonarius prime</th>
-		<td><a href="playthroughs%2Fbloonarius_prime%23chimps%231920x1080.btd6" title="required monkeys: buccaneer(5-2-0), sub(2-2-4), dart(0-0-0), desperado(0-0-0), village(4-0-2), glue(2-0-5), heli(2-0-4), sniper(5-2-0), alchemist(4-2-0)"><i>with MK, Etienne, *, native: 1920x1080, tested for: 2560x1440</i></a><br><br><a href="playthroughs%2Fbloonarius_prime%23impoppable%231920x1080.btd6" title="required monkeys: sub(2-3-5), dart(0-0-0), buccaneer(5-2-2), desperado(5-2-0), village(2-3-0), wizard(5-2-0), boomerang(0-2-4), sniper(5-2-0)"><i>with MK, Benjamin, *, native: 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fbloonarius_prime%23chimps%231920x1080.btd6" title="required monkeys: buccaneer(5-2-0), sub(2-2-4), dart(0-0-0), desperado(0-0-0), village(4-0-2), glue(2-0-5), heli(2-0-4), sniper(5-2-0), alchemist(4-2-0)"><i>with MK, Etienne, *, native: 1920x1080, tested for: 2560x1440</i></a><br><br><a href="playthroughs%2Fbloonarius_prime%23impoppable%231920x1080.btd6" title="required monkeys: sub(2-3-5), dart(0-0-0), buccaneer(5-2-2), desperado(5-2-0), village(2-3-0), wizard(5-2-0), boomerang(0-2-4), sniper(5-2-0)"><i>with MK, Benjamin, *, native: 1920x1080</i></a><br><br><a href="playthroughs%2Fbloonarius_prime%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fbloonarius_prime%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fbloonarius_prime%23chimps%231920x1080.btd6" title="required monkeys: buccaneer(5-2-0), sub(2-2-4), dart(0-0-0), desperado(0-0-0), village(4-0-2), glue(2-0-5), heli(2-0-4), sniper(5-2-0), alchemist(4-2-0)"><i>with MK, Etienne, *, native: 1920x1080, tested for: 2560x1440</i></a><br><br><a href="playthroughs%2Fbloonarius_prime%23impoppable%231920x1080.btd6" title="required monkeys: sub(2-3-5), dart(0-0-0), buccaneer(5-2-2), desperado(5-2-0), village(2-3-0), wizard(5-2-0), boomerang(0-2-4), sniper(5-2-0)"><i>with MK, Benjamin, *, native: 1920x1080</i></a></td>
 		<td></td>
@@ -1106,8 +1125,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Balance</th>
-		<td><a href="playthroughs%2Fbalance%23magic_monkeys_only%232560x1440%23noMK%23noLL.btd6" title="required monkeys: alchemist(3-2-0), ninja(2-0-4), wizard(0-2-5)"><i>supported, Sauda, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fbalance%23magic_monkeys_only%232560x1440%23noMK%23noLL.btd6" title="required monkeys: alchemist(3-2-0), ninja(2-0-4), wizard(0-2-5)"><i>supported, Sauda, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fbalance%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fbalance%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fbalance%23magic_monkeys_only%232560x1440%23noMK%23noLL.btd6" title="required monkeys: alchemist(3-2-0), ninja(2-0-4), wizard(0-2-5)"><i>supported, Sauda, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1124,8 +1143,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Encrypted</th>
-		<td><a href="playthroughs%2Fencrypted%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), dart(0-0-0), sub(0-0-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fencrypted%23magic_monkeys_only%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: wizard(4-3-5), ninja(2-0-4)"><i>supported, Sauda, magic monkeys only, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fencrypted%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), dart(0-0-0), sub(0-0-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fencrypted%23magic_monkeys_only%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: wizard(4-3-5), ninja(2-0-4)"><i>supported, Sauda, magic monkeys only, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fencrypted%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fencrypted%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fencrypted%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), dart(0-0-0), sub(0-0-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fencrypted%23magic_monkeys_only%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: wizard(4-3-5), ninja(2-0-4)"><i>supported, Sauda, magic monkeys only, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1142,8 +1161,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Bazaar</th>
-		<td><a href="playthroughs%2Fbazaar%23medium%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: wizard(4-3-4), ninja(2-0-4), druid(4-0-2)"><i>supported, Sauda, magic monkeys only, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fbazaar%23medium%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: wizard(4-3-4), ninja(2-0-4), druid(4-0-2)"><i>supported, Sauda, magic monkeys only, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fbazaar%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fbazaar%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fbazaar%23medium%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: wizard(4-3-4), ninja(2-0-4), druid(4-0-2)">supported, Sauda, magic monkeys only, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</a></td>
 		<td></td>
@@ -1160,8 +1179,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Adora's temple</th>
-		<td><a href="playthroughs%2Fadoras_temple%23magic_monkeys_only%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: wizard(4-3-5)"><i>supported, Sauda, wizard only, magic monkeys only, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fadoras_temple%23magic_monkeys_only%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: wizard(4-3-5)"><i>supported, Sauda, wizard only, magic monkeys only, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fadoras_temple%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fadoras_temple%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fadoras_temple%23magic_monkeys_only%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: wizard(4-3-5)"><i>supported, Sauda, wizard only, magic monkeys only, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1178,8 +1197,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Spring spring</th>
-		<td><a href="playthroughs%2Fspring_spring%23chimps%231920x1080.btd6" title="required monkeys: sub(2-0-4), dart(0-0-0), buccaneer(5-0-2), village(4-2-0), bomb(5-2-5)"><i>with MK, Striker_jones, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fspring_spring%23medium%232560x1440%23noMK%23noLL.btd6" title="required monkeys: engineer(4-2-0), heli(4-0-3), village(0-2-0)"><i>supported, Sauda, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fspring_spring%23chimps%231920x1080.btd6" title="required monkeys: sub(2-0-4), dart(0-0-0), buccaneer(5-0-2), village(4-2-0), bomb(5-2-5)"><i>with MK, Striker_jones, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fspring_spring%23medium%232560x1440%23noMK%23noLL.btd6" title="required monkeys: engineer(4-2-0), heli(4-0-3), village(0-2-0)"><i>supported, Sauda, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fspring_spring%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fspring_spring%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fspring_spring%23chimps%231920x1080.btd6" title="required monkeys: sub(2-0-4), dart(0-0-0), buccaneer(5-0-2), village(4-2-0), bomb(5-2-5)"><i>with MK, Striker_jones, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fspring_spring%23medium%232560x1440%23noMK%23noLL.btd6" title="required monkeys: engineer(4-2-0), heli(4-0-3), village(0-2-0)">supported, Sauda, native: 2560x1440, tested for: 2560x1440, 1920x1080</a></td>
 		<td></td>
@@ -1196,8 +1215,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Kartsndarts</th>
-		<td><a href="playthroughs%2Fkartsndarts%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fkartsndarts%23hard%232560x1440%23noMK%23noLL.btd6" title="required monkeys: tack(4-0-2), heli(4-0-3), village(0-2-0), sniper(4-0-2)"><i>supported, Sauda, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fkartsndarts%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fkartsndarts%23hard%232560x1440%23noMK%23noLL.btd6" title="required monkeys: tack(4-0-2), heli(4-0-3), village(0-2-0), sniper(4-0-2)"><i>supported, Sauda, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fkartsndarts%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fkartsndarts%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fkartsndarts%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fkartsndarts%23hard%232560x1440%23noMK%23noLL.btd6" title="required monkeys: tack(4-0-2), heli(4-0-3), village(0-2-0), sniper(4-0-2)"><i>supported, Sauda, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1214,8 +1233,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Moon landing</th>
-		<td><a href="playthroughs%2Fmoon_landing%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fmoon_landing%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fmoon_landing%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fmoon_landing%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fmoon_landing%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1232,8 +1251,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Haunted</th>
-		<td><a href="playthroughs%2Fhaunted%23chimps%231920x1080.btd6" title="required monkeys: sub(2-0-4), buccaneer(5-0-2), village(4-2-0), bomb(5-2-5)"><i>with MK, Striker_jones, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fhaunted%23magic_monkeys_only%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: super(3-0-2), alchemist(4-2-0)"><i>supported, Sauda, magic monkeys only, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fhaunted%23chimps%231920x1080.btd6" title="required monkeys: sub(2-0-4), buccaneer(5-0-2), village(4-2-0), bomb(5-2-5)"><i>with MK, Striker_jones, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fhaunted%23magic_monkeys_only%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: super(3-0-2), alchemist(4-2-0)"><i>supported, Sauda, magic monkeys only, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fhaunted%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fhaunted%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fhaunted%23chimps%231920x1080.btd6" title="required monkeys: sub(2-0-4), buccaneer(5-0-2), village(4-2-0), bomb(5-2-5)"><i>with MK, Striker_jones, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fhaunted%23magic_monkeys_only%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: super(3-0-2), alchemist(4-2-0)"><i>supported, Sauda, magic monkeys only, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1250,8 +1269,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Downstream</th>
-		<td><a href="playthroughs%2Fdownstream%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fdownstream%23magic_monkeys_only%232560x1440%23noMK%23noLL.btd6" title="required monkeys: wizard(4-2-5)"><i>supported, Sauda, wizard only, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fdownstream%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fdownstream%23magic_monkeys_only%232560x1440%23noMK%23noLL.btd6" title="required monkeys: wizard(4-2-5)"><i>supported, Sauda, wizard only, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fdownstream%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fdownstream%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fdownstream%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fdownstream%23magic_monkeys_only%232560x1440%23noMK%23noLL.btd6" title="required monkeys: wizard(4-2-5)"><i>supported, Sauda, wizard only, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1268,8 +1287,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Firing range</th>
-		<td></td>
-		<td></td>
+		<td><a href="playthroughs%2Ffiring_range%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Ffiring_range%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -1286,8 +1305,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Cracked</th>
-		<td><a href="playthroughs%2Fcracked%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcracked%23magic_monkeys_only%232560x1440%23noMK%23noLL.btd6" title="required monkeys: wizard(0-2-5), super(3-0-2)"><i>supported, Sauda, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fcracked%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcracked%23magic_monkeys_only%232560x1440%23noMK%23noLL.btd6" title="required monkeys: wizard(0-2-5), super(3-0-2)"><i>supported, Sauda, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcracked%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fcracked%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fcracked%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcracked%23magic_monkeys_only%232560x1440%23noMK%23noLL.btd6" title="required monkeys: wizard(0-2-5), super(3-0-2)"><i>supported, Sauda, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1304,8 +1323,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Streambed</th>
-		<td><a href="playthroughs%2Fstreambed%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fstreambed%23magic_monkeys_only%232560x1440%23noMK%23noLL.btd6" title="required monkeys: wizard(4-2-5)"><i>supported, Sauda, wizard only, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fstreambed%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fstreambed%23magic_monkeys_only%232560x1440%23noMK%23noLL.btd6" title="required monkeys: wizard(4-2-5)"><i>supported, Sauda, wizard only, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fstreambed%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fstreambed%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fstreambed%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fstreambed%23magic_monkeys_only%232560x1440%23noMK%23noLL.btd6" title="required monkeys: wizard(4-2-5)"><i>supported, Sauda, wizard only, magic monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1322,8 +1341,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Chutes</th>
-		<td><a href="playthroughs%2Fchutes%23chimps%231920x1080.btd6" title="required monkeys: dart(0-0-0), buccaneer(5-0-2), sub(2-0-4), desperado(0-0-0), village(4-2-0), bomb(5-2-5), spike(1-3-0)"><i>with MK, Striker_jones, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fchutes%23chimps%231920x1080.btd6" title="required monkeys: dart(0-0-0), buccaneer(5-0-2), sub(2-0-4), desperado(0-0-0), village(4-2-0), bomb(5-2-5), spike(1-3-0)"><i>with MK, Striker_jones, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fchutes%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fchutes%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fchutes%23chimps%231920x1080.btd6" title="required monkeys: dart(0-0-0), buccaneer(5-0-2), sub(2-0-4), desperado(0-0-0), village(4-2-0), bomb(5-2-5), spike(1-3-0)"><i>with MK, Striker_jones, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1340,8 +1359,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Rake</th>
-		<td><a href="playthroughs%2Frake%23hard%232560x1440%23noMK.btd6" title="required monkeys: tack(4-0-2), heli(4-0-3), village(2-2-0), buccaneer(4-2-0), sniper(4-0-2)"><i>supported, Sauda, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Frake%23hard%232560x1440%23noMK.btd6" title="required monkeys: tack(4-0-2), heli(4-0-3), village(2-2-0), buccaneer(4-2-0), sniper(4-0-2)"><i>supported, Sauda, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Frake%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Frake%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Frake%23hard%232560x1440%23noMK.btd6" title="required monkeys: tack(4-0-2), heli(4-0-3), village(2-2-0), buccaneer(4-2-0), sniper(4-0-2)"><i>supported, Sauda, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1358,8 +1377,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Spice islands</th>
-		<td><a href="playthroughs%2Fspice_islands%23chimps%231920x1080.btd6" title="required monkeys: buccaneer(5-0-2), sub(2-0-4), village(4-2-0), bomb(5-2-5)"><i>with MK, Striker_jones, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fspice_islands%23chimps%231920x1080.btd6" title="required monkeys: buccaneer(5-0-2), sub(2-0-4), village(4-2-0), bomb(5-2-5)"><i>with MK, Striker_jones, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fspice_islands%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fspice_islands%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fspice_islands%23chimps%231920x1080.btd6" title="required monkeys: buccaneer(5-0-2), sub(2-0-4), village(4-2-0), bomb(5-2-5)"><i>with MK, Striker_jones, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1377,8 +1396,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	<tr style="border-top: 2px solid white">
 	<th>Sunset Gulch</th>
 	<td rowspan=21>advanced</th>
-		<td><a href="playthroughs%2Fsunset_gulch%23chimps%231920x1080.btd6" title="required monkeys: dart(0-3-2), sniper(5-5-5), village(2-0-2), spike(0-2-3), alchemist(5-2-0)"><i>with MK, Captain_churchill, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fsunset_gulch%23military_only%231920x1080.btd6" title="required monkeys: sniper(4-5-5)"><i>with MK, Captain_churchill, sniper only, military monkeys only, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fsunset_gulch%23chimps%231920x1080.btd6" title="required monkeys: dart(0-3-2), sniper(5-5-5), village(2-0-2), spike(0-2-3), alchemist(5-2-0)"><i>with MK, Captain_churchill, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fsunset_gulch%23military_only%231920x1080.btd6" title="required monkeys: sniper(4-5-5)"><i>with MK, Captain_churchill, sniper only, military monkeys only, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fsunset_gulch%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fsunset_gulch%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fsunset_gulch%23chimps%231920x1080.btd6" title="required monkeys: dart(0-3-2), sniper(5-5-5), village(2-0-2), spike(0-2-3), alchemist(5-2-0)"><i>with MK, Captain_churchill, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fsunset_gulch%23military_only%231920x1080.btd6" title="required monkeys: sniper(4-5-5)"><i>with MK, Captain_churchill, sniper only, military monkeys only, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td><a href="playthroughs%2Fsunset_gulch%23military_only%231920x1080.btd6" title="required monkeys: sniper(4-5-5)">with MK, Captain_churchill, sniper only, military monkeys only, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</a></td>
@@ -1395,8 +1414,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Enchanted Glade</th>
-		<td><a href="playthroughs%2Fenchanted_glade%23chimps%231920x1080.btd6" title="required monkeys: sub(2-0-4), sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fenchanted_glade%23chimps%231920x1080.btd6" title="required monkeys: sub(2-0-4), sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fenchanted_glade%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fenchanted_glade%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fenchanted_glade%23chimps%231920x1080.btd6" title="required monkeys: sub(2-0-4), sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1413,8 +1432,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Last Resort</th>
-		<td></td>
-		<td></td>
+		<td><a href="playthroughs%2Flast_resort%23primary_only%231920x1080.btd6" title="required monkeys: dart(4-2-4), boomerang(4-2-4)"><i>with MK, Benjamin, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Flast_resort%23primary_only%231920x1080.btd6" title="required monkeys: dart(4-2-4), boomerang(4-2-4)">with MK, Benjamin, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -1431,8 +1450,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Ancient Portal</th>
-		<td><a href="playthroughs%2Fancient_portal%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fancient_portal%23hard%232560x1440%23noLLwMK.btd6" title="required monkeys: tack(5-0-2), dart(2-0-5)"><i>with MK, Sauda, primary monkeys only, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td><a href="playthroughs%2Fancient_portal%23hard%232560x1440%23noLLwMK.btd6" title="required monkeys: tack(5-0-2), dart(2-0-5)"><i>with MK, Sauda, primary monkeys only, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fancient_portal%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fancient_portal%23hard%232560x1440%23noLLwMK.btd6" title="required monkeys: tack(5-0-2), dart(2-0-5)"><i>with MK, Sauda, primary monkeys only, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fancient_portal%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fancient_portal%23hard%232560x1440%23noLLwMK.btd6" title="required monkeys: tack(5-0-2), dart(2-0-5)"><i>with MK, Sauda, primary monkeys only, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fancient_portal%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fancient_portal%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fancient_portal%23hard%232560x1440%23noLLwMK.btd6" title="required monkeys: tack(5-0-2), dart(2-0-5)"><i>with MK, Sauda, primary monkeys only, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1449,8 +1468,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Castle revenge</th>
-		<td></td>
-		<td></td>
+		<td><a href="playthroughs%2Fcastle_revenge%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fcastle_revenge%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -1467,26 +1486,26 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Dark path</th>
-		<td><a href="playthroughs%2Fdark_path%23chimps%231920x1080.btd6" title="required monkeys: mortar(0-2-4), sniper(4-2-0), tack(2-0-4), wizard(0-2-5), village(4-0-2), alchemist(4-3-0), boomerang(5-0-2), glue(2-0-4), spike(0-2-5)"><i>with MK, Psi, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fdark_path%23impoppable%231920x1080.btd6" title="required monkeys: mortar(0-2-5), glue(2-0-4), sniper(5-2-0), tack(2-0-5), wizard(0-2-5), village(4-0-2), alchemist(5-3-0), boomerang(5-0-2), spike(0-2-5)"><i>with MK, Benjamin, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
-		<td></td>
-		<td><a href="playthroughs%2Fdark_path%23chimps%231920x1080.btd6" title="required monkeys: mortar(0-2-4), sniper(4-2-0), tack(2-0-4), wizard(0-2-5), village(4-0-2), alchemist(4-3-0), boomerang(5-0-2), glue(2-0-4), spike(0-2-5)"><i>with MK, Psi, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fdark_path%23impoppable%231920x1080.btd6" title="required monkeys: mortar(0-2-5), glue(2-0-4), sniper(5-2-0), tack(2-0-5), wizard(0-2-5), village(4-0-2), alchemist(5-3-0), boomerang(5-0-2), spike(0-2-5)"><i>with MK, Benjamin, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
-		<td></td>
+		<td><a href="playthroughs%2Fdark_path%23chimps%231920x1080.btd6" title="required monkeys: mortar(0-2-4), sniper(4-2-0), tack(2-0-4), wizard(0-2-5), village(4-0-2), alchemist(4-3-0), boomerang(5-0-2), glue(2-0-4), spike(0-2-5)"><i>with MK, Psi, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fdark_path%23impoppable%231920x1080.btd6" title="required monkeys: mortar(0-2-5), glue(2-0-4), sniper(5-2-0), tack(2-0-5), wizard(0-2-5), village(4-0-2), alchemist(5-3-0), boomerang(5-0-2), spike(0-2-5)"><i>with MK, Benjamin, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fdark_path%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fdark_path%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fdark_path%23chimps%231920x1080.btd6" title="required monkeys: mortar(0-2-4), sniper(4-2-0), tack(2-0-4), wizard(0-2-5), village(4-0-2), alchemist(4-3-0), boomerang(5-0-2), glue(2-0-4), spike(0-2-5)"><i>with MK, Psi, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fdark_path%23impoppable%231920x1080.btd6" title="required monkeys: mortar(0-2-5), glue(2-0-4), sniper(5-2-0), tack(2-0-5), wizard(0-2-5), village(4-0-2), alchemist(5-3-0), boomerang(5-0-2), spike(0-2-5)"><i>with MK, Benjamin, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
 		<td></td>
 		<td></td>
-		<td><a href="playthroughs%2Fdark_path%23alternate_bloons_rounds%231920x1080.btd6" title="required monkeys: dart(0-0-0), glue(2-0-3), sniper(1-1-0), mortar(0-2-2), wizard(0-2-5), village(4-0-2), alchemist(4-3-0), boomerang(5-0-2), spike(0-2-5)">with MK, Ezili, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</a></td>
+		<td><a href="playthroughs%2Fdark_path%23chimps%231920x1080.btd6" title="required monkeys: mortar(0-2-4), sniper(4-2-0), tack(2-0-4), wizard(0-2-5), village(4-0-2), alchemist(4-3-0), boomerang(5-0-2), glue(2-0-4), spike(0-2-5)"><i>with MK, Psi, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fdark_path%23impoppable%231920x1080.btd6" title="required monkeys: mortar(0-2-5), glue(2-0-4), sniper(5-2-0), tack(2-0-5), wizard(0-2-5), village(4-0-2), alchemist(5-3-0), boomerang(5-0-2), spike(0-2-5)"><i>with MK, Benjamin, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td><a href="playthroughs%2Fdark_path%23alternate_bloons_rounds%231920x1080.btd6" title="required monkeys: glue(2-0-3), sniper(1-1-0), mortar(0-2-2), wizard(0-2-5), village(4-0-2), alchemist(4-3-0), boomerang(5-0-2), spike(0-2-5)">with MK, Ezili, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</a></td>
 		<td><a href="playthroughs%2Fdark_path%23impoppable%231920x1080.btd6" title="required monkeys: mortar(0-2-5), glue(2-0-4), sniper(5-2-0), tack(2-0-5), wizard(0-2-5), village(4-0-2), alchemist(5-3-0), boomerang(5-0-2), spike(0-2-5)">with MK, Benjamin, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</a></td>
 		<td><a href="playthroughs%2Fdark_path%23chimps%231920x1080.btd6" title="required monkeys: mortar(0-2-4), sniper(4-2-0), tack(2-0-4), wizard(0-2-5), village(4-0-2), alchemist(4-3-0), boomerang(5-0-2), glue(2-0-4), spike(0-2-5)">with MK, Psi, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</a></td>
 		<td></td>
 	</tr>
 	<tr>
 	<th>Erosion</th>
-		<td></td>
-		<td></td>
+		<td><a href="playthroughs%2Ferosion%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-2-4), dart(0-2-4)"><i>with MK, Silas, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Ferosion%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-2-4), dart(0-2-4)">with MK, Silas, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -1503,8 +1522,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Midnight mansion</th>
-		<td></td>
-		<td></td>
+		<td><a href="playthroughs%2Fmidnight_mansion%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fmidnight_mansion%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -1521,8 +1540,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Sunken columns</th>
-		<td><a href="playthroughs%2Fsunken_columns%23hard%232560x1440%23noLL.btd6" title="required monkeys: engineer(4-2-0), heli(4-0-4), sniper(4-0-2), tack(4-0-2), buccaneer(4-2-0)"><i>with MK, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fsunken_columns%23hard%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: wizard(0-2-4), heli(4-0-3), sniper(4-0-2), village(2-2-0), buccaneer(4-2-0)"><i>supported, Sauda, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fsunken_columns%23hard%232560x1440%23noLL.btd6" title="required monkeys: engineer(4-2-0), heli(4-0-4), sniper(4-0-2), tack(4-0-2), buccaneer(4-2-0)"><i>with MK, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fsunken_columns%23hard%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: wizard(0-2-4), heli(4-0-3), sniper(4-0-2), village(2-2-0), buccaneer(4-2-0)"><i>supported, Sauda, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fsunken_columns%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fsunken_columns%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fsunken_columns%23hard%232560x1440%23noLL.btd6" title="required monkeys: engineer(4-2-0), heli(4-0-4), sniper(4-0-2), tack(4-0-2), buccaneer(4-2-0)"><i>with MK, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fsunken_columns%23hard%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: wizard(0-2-4), heli(4-0-3), sniper(4-0-2), village(2-2-0), buccaneer(4-2-0)"><i>supported, Sauda, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1539,8 +1558,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>X factor</th>
-		<td><a href="playthroughs%2Fx_factor%23hard%232560x1440%23noLL.btd6" title="required monkeys: engineer(4-2-0), sniper(4-0-2), tack(4-0-2), heli(4-0-4)"><i>with MK, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fx_factor%23hard%232560x1440%23noLL.btd6" title="required monkeys: engineer(4-2-0), sniper(4-0-2), tack(4-0-2), heli(4-0-4)"><i>with MK, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fx_factor%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-2-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fx_factor%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-2-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fx_factor%23hard%232560x1440%23noLL.btd6" title="required monkeys: engineer(4-2-0), sniper(4-0-2), tack(4-0-2), heli(4-0-4)"><i>with MK, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1557,8 +1576,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Mesa</th>
-		<td><a href="playthroughs%2Fmesa%23hard%232560x1440%23noLL.btd6" title="required monkeys: engineer(4-2-0), sniper(4-0-2), heli(4-0-4), tack(4-0-2)"><i>with MK, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fmesa%23hard%232560x1440%23noLL.btd6" title="required monkeys: engineer(4-2-0), sniper(4-0-2), heli(4-0-4), tack(4-0-2)"><i>with MK, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fmesa%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fmesa%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fmesa%23hard%232560x1440%23noLL.btd6" title="required monkeys: engineer(4-2-0), sniper(4-0-2), heli(4-0-4), tack(4-0-2)"><i>with MK, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1593,8 +1612,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Spillway</th>
-		<td><a href="playthroughs%2Fspillway%23chimps%231920x1080.btd6" title="required monkeys: ninja(2-0-4), sniper(2-1-0), wizard(5-2-0), village(2-0-2), mermonkey(5-2-0), spike(2-5-0), mortar(0-2-4)"><i>with MK, Etienne, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fspillway%23hard%232560x1440%23noLLwMK.btd6" title="required monkeys: ninja(2-0-4), buccaneer(4-4-0), heli(4-0-3)"><i>with MK, Etienne, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fspillway%23hard%232560x1440%23noMK%23noLL.btd6" title="required monkeys: ninja(2-0-1), buccaneer(5-2-0), heli(4-0-3)"><i>supported, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fspillway%23chimps%231920x1080.btd6" title="required monkeys: ninja(2-0-4), sniper(2-1-0), wizard(5-2-0), village(2-0-2), mermonkey(5-2-0), spike(2-5-0), mortar(0-2-4)"><i>with MK, Etienne, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fspillway%23hard%232560x1440%23noLLwMK.btd6" title="required monkeys: ninja(2-0-4), buccaneer(4-4-0), heli(4-0-3)"><i>with MK, Etienne, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fspillway%23hard%232560x1440%23noMK%23noLL.btd6" title="required monkeys: ninja(2-0-1), buccaneer(5-2-0), heli(4-0-3)"><i>supported, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fspillway%23primary_only%231920x1080.btd6" title="required monkeys: dart(4-0-2), boomerang(4-0-2)"><i>with MK, Psi, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fspillway%23primary_only%231920x1080.btd6" title="required monkeys: dart(4-0-2), boomerang(4-0-2)">with MK, Psi, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fspillway%23chimps%231920x1080.btd6" title="required monkeys: ninja(2-0-4), sniper(2-1-0), wizard(5-2-0), village(2-0-2), mermonkey(5-2-0), spike(2-5-0), mortar(0-2-4)"><i>with MK, Etienne, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fspillway%23hard%232560x1440%23noLLwMK.btd6" title="required monkeys: ninja(2-0-4), buccaneer(4-4-0), heli(4-0-3)"><i>with MK, Etienne, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fspillway%23hard%232560x1440%23noMK%23noLL.btd6" title="required monkeys: ninja(2-0-1), buccaneer(5-2-0), heli(4-0-3)"><i>supported, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1611,8 +1630,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Cargo</th>
-		<td><a href="playthroughs%2Fcargo%23chimps%231920x1080.btd6" title="required monkeys: dart(4-0-2), sub(2-0-5), alchemist(5-0-0), village(2-0-2), sniper(0-5-5), super(2-0-3)"><i>with MK, Striker_jones, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcargo%23hard%232560x1440%23noLL.btd6" title="required monkeys: engineer(4-2-0), heli(4-0-4), tack(4-2-0), buccaneer(4-2-0), druid(3-0-2), ninja(2-0-4)"><i>with MK, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcargo%23hard%232560x1440%23noMK%23noLLwMK%23chimpsPotential.btd6" title="required monkeys: dart(0-0-0), sniper(2-0-5), spike(0-3-5), village(3-0-2), wizard(4-2-5), alchemist(4-3-1), glue(0-1-4)"><i>supported, Obyn_greenfoot, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fcargo%23chimps%231920x1080.btd6" title="required monkeys: dart(4-0-2), sub(2-0-5), alchemist(5-0-0), village(2-0-2), sniper(0-5-5), super(2-0-3)"><i>with MK, Striker_jones, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcargo%23hard%232560x1440%23noLL.btd6" title="required monkeys: engineer(4-2-0), heli(4-0-4), tack(4-2-0), buccaneer(4-2-0), druid(3-0-2), ninja(2-0-4)"><i>with MK, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcargo%23hard%232560x1440%23noMK%23noLLwMK%23chimpsPotential.btd6" title="required monkeys: dart(0-0-0), sniper(2-0-5), spike(0-3-5), village(3-0-2), wizard(4-2-5), alchemist(4-3-1), glue(0-1-4)"><i>supported, Obyn_greenfoot, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcargo%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fcargo%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fcargo%23chimps%231920x1080.btd6" title="required monkeys: dart(4-0-2), sub(2-0-5), alchemist(5-0-0), village(2-0-2), sniper(0-5-5), super(2-0-3)"><i>with MK, Striker_jones, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcargo%23hard%232560x1440%23noLL.btd6" title="required monkeys: engineer(4-2-0), heli(4-0-4), tack(4-2-0), buccaneer(4-2-0), druid(3-0-2), ninja(2-0-4)"><i>with MK, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcargo%23hard%232560x1440%23noMK%23noLLwMK%23chimpsPotential.btd6" title="required monkeys: dart(0-0-0), sniper(2-0-5), spike(0-3-5), village(3-0-2), wizard(4-2-5), alchemist(4-3-1), glue(0-1-4)"><i>supported, Obyn_greenfoot, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1629,8 +1648,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Pat's pond</th>
-		<td><a href="playthroughs%2Fpats_pond%23chimps%231920x1080.btd6" title="required monkeys: druid(1-3-0), dart(0-3-5), tack(2-0-5), sniper(0-2-5), village(4-2-0), alchemist(5-0-0), spike(2-3-0)"><i>with MK, Obyn_greenfoot, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fpats_pond%23hard%232560x1440%23noMK%23noLL.btd6" title="required monkeys: sub(0-2-2), wizard(0-2-5), village(2-0-2), spike(3-2-4), alchemist(4-0-0), heli(4-0-2)"><i>supported, Sauda, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fpats_pond%23chimps%231920x1080.btd6" title="required monkeys: druid(1-3-0), dart(0-3-5), tack(2-0-5), sniper(0-2-5), village(4-2-0), alchemist(5-0-0), spike(2-3-0)"><i>with MK, Obyn_greenfoot, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fpats_pond%23hard%232560x1440%23noMK%23noLL.btd6" title="required monkeys: sub(0-2-2), wizard(0-2-5), village(2-0-2), spike(3-2-4), alchemist(4-0-0), heli(4-0-2)"><i>supported, Sauda, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fpats_pond%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fpats_pond%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fpats_pond%23chimps%231920x1080.btd6" title="required monkeys: druid(1-3-0), dart(0-3-5), tack(2-0-5), sniper(0-2-5), village(4-2-0), alchemist(5-0-0), spike(2-3-0)"><i>with MK, Obyn_greenfoot, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fpats_pond%23hard%232560x1440%23noMK%23noLL.btd6" title="required monkeys: sub(0-2-2), wizard(0-2-5), village(2-0-2), spike(3-2-4), alchemist(4-0-0), heli(4-0-2)"><i>supported, Sauda, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1647,8 +1666,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Peninsula</th>
-		<td><a href="playthroughs%2Fpeninsula%23hard%232560x1440%23noLLwMK.btd6" title="required monkeys: buccaneer(4-4-0), sniper(4-0-2), heli(4-0-4), tack(4-0-2)"><i>with MK, Etienne, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fpeninsula%23hard%232560x1440%23noMK%23noLL%23chimpsPotential.btd6" title="required monkeys: dart(0-0-2), sniper(4-5-2), spike(0-2-5), alchemist(4-3-1), village(4-0-2), boomerang(2-0-4), glue(0-2-3)"><i>supported, Psi, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fpeninsula%23hard%232560x1440%23noLLwMK.btd6" title="required monkeys: buccaneer(4-4-0), sniper(4-0-2), heli(4-0-4), tack(4-0-2)"><i>with MK, Etienne, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fpeninsula%23hard%232560x1440%23noMK%23noLL%23chimpsPotential.btd6" title="required monkeys: dart(0-0-2), sniper(4-5-2), spike(0-2-5), alchemist(4-3-1), village(4-0-2), boomerang(2-0-4), glue(0-2-3)"><i>supported, Psi, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fpeninsula%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-2-4), dart(0-2-4)"><i>with MK, Silas, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fpeninsula%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-2-4), dart(0-2-4)">with MK, Silas, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fpeninsula%23hard%232560x1440%23noLLwMK.btd6" title="required monkeys: buccaneer(4-4-0), sniper(4-0-2), heli(4-0-4), tack(4-0-2)"><i>with MK, Etienne, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fpeninsula%23hard%232560x1440%23noMK%23noLL%23chimpsPotential.btd6" title="required monkeys: dart(0-0-2), sniper(4-5-2), spike(0-2-5), alchemist(4-3-1), village(4-0-2), boomerang(2-0-4), glue(0-2-3)"><i>supported, Psi, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1665,8 +1684,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>High finance</th>
-		<td><a href="playthroughs%2Fhigh_finance%23hard%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: buccaneer(4-4-0), village(2-2-0), sniper(4-0-2), heli(4-0-2), tack(4-0-2)"><i>supported, Sauda, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fhigh_finance%23hard%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: buccaneer(4-4-0), village(2-2-0), sniper(4-0-2), heli(4-0-2), tack(4-0-2)"><i>supported, Sauda, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fhigh_finance%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fhigh_finance%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fhigh_finance%23hard%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: buccaneer(4-4-0), village(2-2-0), sniper(4-0-2), heli(4-0-2), tack(4-0-2)"><i>supported, Sauda, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1683,8 +1702,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Another brick</th>
-		<td><a href="playthroughs%2Fanother_brick%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), sub(0-0-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fanother_brick%23hard%232560x1440%23noLL.btd6" title="required monkeys: engineer(4-2-0), buccaneer(5-2-0), heli(4-0-3)"><i>with MK, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fanother_brick%23hard%232560x1440%23noMK%23noLL.btd6" title="required monkeys: buccaneer(5-2-0), village(2-2-0), heli(4-0-3)"><i>supported, Sauda, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fanother_brick%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), sub(0-0-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fanother_brick%23hard%232560x1440%23noLL.btd6" title="required monkeys: engineer(4-2-0), buccaneer(5-2-0), heli(4-0-3)"><i>with MK, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fanother_brick%23hard%232560x1440%23noMK%23noLL.btd6" title="required monkeys: buccaneer(5-2-0), village(2-2-0), heli(4-0-3)"><i>supported, Sauda, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fanother_brick%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fanother_brick%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fanother_brick%23chimps%231920x1080.btd6" title="required monkeys: sniper(4-2-0), sub(0-0-0), heli(5-0-5), village(2-3-0), glue(0-2-4)"><i>with MK, Sauda, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fanother_brick%23hard%232560x1440%23noLL.btd6" title="required monkeys: engineer(4-2-0), buccaneer(5-2-0), heli(4-0-3)"><i>with MK, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fanother_brick%23hard%232560x1440%23noMK%23noLL.btd6" title="required monkeys: buccaneer(5-2-0), village(2-2-0), heli(4-0-3)"><i>supported, Sauda, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1701,8 +1720,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Off the coast</th>
-		<td><a href="playthroughs%2Foff_the_coast%23chimps%231920x1080.btd6" title="required monkeys: sub(2-0-4), dart(0-0-0), buccaneer(5-0-2), village(4-2-0), bomb(5-2-5), spike(1-3-0)"><i>with MK, Striker_jones, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Foff_the_coast%23hard%232560x1440%23noLL.btd6" title="required monkeys: buccaneer(5-4-0), heli(4-0-3)"><i>with MK, Etienne, military monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Foff_the_coast%23hard%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: buccaneer(5-2-0), village(3-2-0), tack(3-0-2), heli(4-0-3)"><i>supported, Sauda, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Foff_the_coast%23chimps%231920x1080.btd6" title="required monkeys: sub(2-0-4), dart(0-0-0), buccaneer(5-0-2), village(4-2-0), bomb(5-2-5), spike(1-3-0)"><i>with MK, Striker_jones, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Foff_the_coast%23hard%232560x1440%23noLL.btd6" title="required monkeys: buccaneer(5-4-0), heli(4-0-3)"><i>with MK, Etienne, military monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Foff_the_coast%23hard%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: buccaneer(5-2-0), village(3-2-0), tack(3-0-2), heli(4-0-3)"><i>supported, Sauda, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Foff_the_coast%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Foff_the_coast%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Foff_the_coast%23chimps%231920x1080.btd6" title="required monkeys: sub(2-0-4), dart(0-0-0), buccaneer(5-0-2), village(4-2-0), bomb(5-2-5), spike(1-3-0)"><i>with MK, Striker_jones, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Foff_the_coast%23hard%232560x1440%23noLL.btd6" title="required monkeys: buccaneer(5-4-0), heli(4-0-3)"><i>with MK, Etienne, military monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Foff_the_coast%23hard%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: buccaneer(5-2-0), village(3-2-0), tack(3-0-2), heli(4-0-3)"><i>supported, Sauda, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td><a href="playthroughs%2Foff_the_coast%23hard%232560x1440%23noLL.btd6" title="required monkeys: buccaneer(5-4-0), heli(4-0-3)"><i>with MK, Etienne, military monkeys only, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
@@ -1719,8 +1738,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Cornfield</th>
-		<td><a href="playthroughs%2Fcornfield%23chimps%232560x1440.btd6" title="required monkeys: desperado(2-4-0), dart(0-2-0), tack(2-0-4), boomerang(0-2-4), village(4-3-0), glue(0-3-5), ace(2-0-4), druid(2-4-0), ninja(2-0-4)"><i>with MK, Psi, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcornfield%23hard%232560x1440%23noLL.btd6" title="required monkeys: tack(4-0-2), ninja(2-0-4), heli(4-0-3), glue(5-2-0)"><i>with MK, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcornfield%23hard%232560x1440%23noMK%23noLL.btd6" title="required monkeys: tack(4-0-2), heli(4-0-3), village(2-2-0)"><i>supported, Sauda, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fcornfield%23chimps%232560x1440.btd6" title="required monkeys: desperado(2-4-0), dart(0-2-0), tack(2-0-4), boomerang(0-2-4), village(4-3-0), glue(0-3-5), ace(2-0-4), druid(2-4-0), ninja(2-0-4)"><i>with MK, Psi, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcornfield%23hard%232560x1440%23noLL.btd6" title="required monkeys: tack(4-0-2), ninja(2-0-4), heli(4-0-3), glue(5-2-0)"><i>with MK, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcornfield%23hard%232560x1440%23noMK%23noLL.btd6" title="required monkeys: tack(4-0-2), heli(4-0-3), village(2-2-0)"><i>supported, Sauda, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcornfield%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fcornfield%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fcornfield%23chimps%232560x1440.btd6" title="required monkeys: desperado(2-4-0), dart(0-2-0), tack(2-0-4), boomerang(0-2-4), village(4-3-0), glue(0-3-5), ace(2-0-4), druid(2-4-0), ninja(2-0-4)"><i>with MK, Psi, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcornfield%23hard%232560x1440%23noLL.btd6" title="required monkeys: tack(4-0-2), ninja(2-0-4), heli(4-0-3), glue(5-2-0)"><i>with MK, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fcornfield%23hard%232560x1440%23noMK%23noLL.btd6" title="required monkeys: tack(4-0-2), heli(4-0-3), village(2-2-0)"><i>supported, Sauda, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1737,8 +1756,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Underground</th>
-		<td><a href="playthroughs%2Funderground%23chimps%231920x1080.btd6" title="required monkeys: desperado(0-0-0), dart(0-3-2), sniper(5-2-0), village(4-2-2), glue(5-2-0), alchemist(4-2-0), wizard(5-2-0)"><i>with MK, Captain_churchill, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Funderground%23hard%232560x1440%23noLL.btd6" title="required monkeys: tack(4-0-4), ninja(2-0-4), heli(4-0-3)"><i>with MK, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Funderground%23hard%232560x1440%23noMK.btd6" title="required monkeys: tack(4-0-2), sniper(4-0-2), heli(4-0-4), ninja(3-0-1), village(2-2-0)"><i>supported, Sauda, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Funderground%23impoppable%231920x1080.btd6" title="required monkeys: desperado(0-0-0), dart(0-3-2), sniper(5-2-5), village(5-3-2), glue(5-2-0), tack(2-0-5), wizard(5-2-0), alchemist(4-2-0)"><i>with MK, Benjamin, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Funderground%23chimps%231920x1080.btd6" title="required monkeys: desperado(0-0-0), dart(0-3-2), sniper(5-2-0), village(4-2-2), glue(5-2-0), alchemist(4-2-0), wizard(5-2-0)"><i>with MK, Captain_churchill, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Funderground%23hard%232560x1440%23noLL.btd6" title="required monkeys: tack(4-0-4), ninja(2-0-4), heli(4-0-3)"><i>with MK, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Funderground%23hard%232560x1440%23noMK.btd6" title="required monkeys: tack(4-0-2), sniper(4-0-2), heli(4-0-4), ninja(3-0-1), village(2-2-0)"><i>supported, Sauda, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Funderground%23impoppable%231920x1080.btd6" title="required monkeys: desperado(0-0-0), dart(0-3-2), sniper(5-2-5), village(5-3-2), glue(5-2-0), tack(2-0-5), wizard(5-2-0), alchemist(4-2-0)"><i>with MK, Benjamin, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Funderground%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Funderground%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Funderground%23chimps%231920x1080.btd6" title="required monkeys: desperado(0-0-0), dart(0-3-2), sniper(5-2-0), village(4-2-2), glue(5-2-0), alchemist(4-2-0), wizard(5-2-0)"><i>with MK, Captain_churchill, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Funderground%23hard%232560x1440%23noLL.btd6" title="required monkeys: tack(4-0-4), ninja(2-0-4), heli(4-0-3)"><i>with MK, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Funderground%23hard%232560x1440%23noMK.btd6" title="required monkeys: tack(4-0-2), sniper(4-0-2), heli(4-0-4), ninja(3-0-1), village(2-2-0)"><i>supported, Sauda, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Funderground%23impoppable%231920x1080.btd6" title="required monkeys: desperado(0-0-0), dart(0-3-2), sniper(5-2-5), village(5-3-2), glue(5-2-0), tack(2-0-5), wizard(5-2-0), alchemist(4-2-0)"><i>with MK, Benjamin, *, native: 1920x1080, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1774,8 +1793,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Dark dungeons</th>
-		<td></td>
-		<td></td>
+		<td><a href="playthroughs%2Fdark_dungeons%23primary_only%231920x1080.btd6" title="required monkeys: dart(4-0-2), tack(2-0-4)"><i>with MK, Psi, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fdark_dungeons%23primary_only%231920x1080.btd6" title="required monkeys: dart(4-0-2), tack(2-0-4)">with MK, Psi, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -1810,8 +1829,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Ravine</th>
-		<td><a href="playthroughs%2Fravine%23hard%232560x1440.btd6" title="required monkeys: dart(0-2-4), sniper(4-0-2), wizard(2-0-4), spike(4-2-0), alchemist(4-2-0), ice(0-3-2), heli(2-0-3)"><i>with MK, Benjamin, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fravine%23hard%232560x1440.btd6" title="required monkeys: dart(0-2-4), sniper(4-0-2), wizard(2-0-4), spike(4-2-0), alchemist(4-2-0), ice(0-3-2), heli(2-0-3)"><i>with MK, Benjamin, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fravine%23primary_only%231920x1080.btd6" title="required monkeys: dart(0-2-4), boomerang(4-0-2), desperado(3-2-0)"><i>with MK, Sauda, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fravine%23primary_only%231920x1080.btd6" title="required monkeys: dart(0-2-4), boomerang(4-0-2), desperado(3-2-0)">with MK, Sauda, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td><a href="playthroughs%2Fravine%23deflation%232560x1440%23noMK%23noLL.btd6" title="required monkeys: ace(2-0-3), alchemist(4-0-1), village(2-2-0)">supported, Sauda, native: 2560x1440, tested for: 2560x1440, 1920x1080</a></td>
 		<td><a href="playthroughs%2Fravine%23hard%232560x1440.btd6" title="required monkeys: dart(0-2-4), sniper(4-0-2), wizard(2-0-4), spike(4-2-0), alchemist(4-2-0), ice(0-3-2), heli(2-0-3)"><i>with MK, Benjamin, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1828,8 +1847,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Flooded valley</th>
-		<td><a href="playthroughs%2Fflooded_valley%23hard%232560x1440%23noMK.btd6" title="required monkeys: sub(2-0-4), buccaneer(0-2-0), spike(4-0-2), village(2-0-2), alchemist(4-0-1), sniper(3-3-2), wizard(4-2-0)"><i>supported, Psi, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fflooded_valley%23hard%232560x1440%23noMK.btd6" title="required monkeys: sub(2-0-4), buccaneer(0-2-0), spike(4-0-2), village(2-0-2), alchemist(4-0-1), sniper(3-3-2), wizard(4-2-0)"><i>supported, Psi, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fflooded_valley%23primary_only%231920x1080.btd6" title="required monkeys: dart(0-2-4), boomerang(4-2-4), desperado(4-2-0)"><i>with MK, Silas, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fflooded_valley%23primary_only%231920x1080.btd6" title="required monkeys: dart(0-2-4), boomerang(4-2-4), desperado(4-2-0)">with MK, Silas, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fflooded_valley%23hard%232560x1440%23noMK.btd6" title="required monkeys: sub(2-0-4), buccaneer(0-2-0), spike(4-0-2), village(2-0-2), alchemist(4-0-1), sniper(3-3-2), wizard(4-2-0)"><i>supported, Psi, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1846,8 +1865,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Infernal</th>
-		<td><a href="playthroughs%2Finfernal%23hard%232560x1440%23noMK%23noLLwMK%23chimpsPotential.btd6" title="required monkeys: dart(0-2-5), sub(2-0-3), sniper(1-0-1), village(2-2-0), heli(5-0-2), alchemist(4-0-1), wizard(0-2-5), spike(3-2-0)"><i>supported, Quincy, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Finfernal%23hard%232560x1440%23noMK%23noLLwMK%23chimpsPotential.btd6" title="required monkeys: dart(0-2-5), sub(2-0-3), sniper(1-0-1), village(2-2-0), heli(5-0-2), alchemist(4-0-1), wizard(0-2-5), spike(3-2-0)"><i>supported, Quincy, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Finfernal%23primary_only%231920x1080.btd6" title="required monkeys: desperado(4-2-0), boomerang(4-0-2)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Finfernal%23primary_only%231920x1080.btd6" title="required monkeys: desperado(4-2-0), boomerang(4-0-2)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td><a href="playthroughs%2Finfernal%23deflation%232560x1440%23noMK%23noLL.btd6" title="required monkeys: boomerang(2-0-2), sniper(4-2-4)">supported, Etienne, native: 2560x1440, tested for: 2560x1440, 1920x1080</a></td>
 		<td><a href="playthroughs%2Finfernal%23hard%232560x1440%23noMK%23noLLwMK%23chimpsPotential.btd6" title="required monkeys: dart(0-2-5), sub(2-0-3), sniper(1-0-1), village(2-2-0), heli(5-0-2), alchemist(4-0-1), wizard(0-2-5), spike(3-2-0)"><i>supported, Quincy, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1864,8 +1883,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Bloody puddles</th>
-		<td><a href="playthroughs%2Fbloody_puddles%23hard%232560x1440%23noMK%23RNG.btd6" title="required monkeys: sub(2-0-3), dart(0-0-2), sniper(4-5-5), druid(0-3-0), village(2-0-2), alchemist(4-2-1), glue(1-1-0)"><i>supported, Quincy, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fbloody_puddles%23hard%232560x1440%23noMK%23RNG.btd6" title="required monkeys: sub(2-0-3), dart(0-0-2), sniper(4-5-5), druid(0-3-0), village(2-0-2), alchemist(4-2-1), glue(1-1-0)"><i>supported, Quincy, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fbloody_puddles%23primary_only%231920x1080.btd6" title="required monkeys: dart(0-3-3), desperado(4-2-0), boomerang(4-0-2)"><i>with MK, Psi, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fbloody_puddles%23primary_only%231920x1080.btd6" title="required monkeys: dart(0-3-3), desperado(4-2-0), boomerang(4-0-2)">with MK, Psi, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fbloody_puddles%23hard%232560x1440%23noMK%23RNG.btd6" title="required monkeys: sub(2-0-3), dart(0-0-2), sniper(4-5-5), druid(0-3-0), village(2-0-2), alchemist(4-2-1), glue(1-1-0)"><i>supported, Quincy, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1882,8 +1901,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Workshop</th>
-		<td><a href="playthroughs%2Fworkshop%23hard%232560x1440.btd6" title="required monkeys: spike(4-2-0), alchemist(4-2-0), heli(4-0-3), tack(4-0-2)"><i>with MK, Psi, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fworkshop%23hard%232560x1440.btd6" title="required monkeys: spike(4-2-0), alchemist(4-2-0), heli(4-0-3), tack(4-0-2)"><i>with MK, Psi, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fworkshop%23primary_only%231920x1080.btd6" title="required monkeys: dart(0-2-4), boomerang(4-2-4), desperado(4-2-0)"><i>with MK, Obyn_greenfoot, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fworkshop%23primary_only%231920x1080.btd6" title="required monkeys: dart(0-2-4), boomerang(4-2-4), desperado(4-2-0)">with MK, Obyn_greenfoot, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fworkshop%23hard%232560x1440.btd6" title="required monkeys: spike(4-2-0), alchemist(4-2-0), heli(4-0-3), tack(4-0-2)"><i>with MK, Psi, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1900,8 +1919,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Quad</th>
-		<td><a href="playthroughs%2Fquad%23hard%232560x1440%23noMK.btd6" title="required monkeys: dart(0-0-0), sub(2-0-2), wizard(0-3-2), sniper(1-0-0), spike(3-2-0), ice(4-1-3), village(4-0-2), alchemist(3-0-0), bomb(2-0-3), tack(2-0-4), glue(0-1-3)"><i>supported, Sauda, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fquad%23medium%232560x1440%23noMK.btd6" title="required monkeys: tack(4-0-2), ninja(4-0-1), buccaneer(4-3-2), village(0-2-0), heli(2-0-3), sniper(3-0-2)"><i>supported, -, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fquad%23hard%232560x1440%23noMK.btd6" title="required monkeys: dart(0-0-0), sub(2-0-2), wizard(0-3-2), sniper(1-0-0), spike(3-2-0), ice(4-1-3), village(4-0-2), alchemist(3-0-0), bomb(2-0-3), tack(2-0-4), glue(0-1-3)"><i>supported, Sauda, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fquad%23medium%232560x1440%23noMK.btd6" title="required monkeys: tack(4-0-2), ninja(4-0-1), buccaneer(4-3-2), village(0-2-0), heli(2-0-3), sniper(3-0-2)"><i>supported, -, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fquad%23primary_only%231920x1080.btd6" title="required monkeys: dart(0-2-4), boomerang(4-0-2)"><i>with MK, Obyn_greenfoot, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fquad%23primary_only%231920x1080.btd6" title="required monkeys: dart(0-2-4), boomerang(4-0-2)">with MK, Obyn_greenfoot, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fquad%23hard%232560x1440%23noMK.btd6" title="required monkeys: dart(0-0-0), sub(2-0-2), wizard(0-3-2), sniper(1-0-0), spike(3-2-0), ice(4-1-3), village(4-0-2), alchemist(3-0-0), bomb(2-0-3), tack(2-0-4), glue(0-1-3)"><i>supported, Sauda, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fquad%23medium%232560x1440%23noMK.btd6" title="required monkeys: tack(4-0-2), ninja(4-0-1), buccaneer(4-3-2), village(0-2-0), heli(2-0-3), sniper(3-0-2)">supported, -, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</a></td>
 		<td></td>
@@ -1918,8 +1937,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Dark castle</th>
-		<td><a href="playthroughs%2Fdark_castle%23chimps%232560x1440%23noMK%23noLL.btd6" title="required monkeys: dart(0-0-2), sub(2-0-3), alchemist(4-2-0), super(3-0-2), village(2-0-2), spike(3-2-5), sniper(4-0-2), boomerang(0-2-4), glue(0-1-3), mortar(0-0-4)"><i>supported, Obyn_greenfoot, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fdark_castle%23hard%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: sub(0-0-0), dart(0-0-0), spike(0-2-3), druid(0-1-4), alchemist(4-2-0), village(2-2-0)"><i>supported, Obyn_greenfoot, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fdark_castle%23primary_only%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: tack(4-0-2), boomerang(3-0-2), dart(0-2-4)"><i>supported, Sauda, primary monkeys only, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td><a href="playthroughs%2Fdark_castle%23primary_only%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: tack(4-0-2), boomerang(3-0-2), dart(0-2-4)">supported, Sauda, primary monkeys only, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</a></td>
+		<td><a href="playthroughs%2Fdark_castle%23chimps%232560x1440%23noMK%23noLL.btd6" title="required monkeys: dart(0-0-2), sub(2-0-3), alchemist(4-2-0), super(3-0-2), village(2-0-2), spike(3-2-5), sniper(4-0-2), boomerang(0-2-4), glue(0-1-3), mortar(0-0-4)"><i>supported, Obyn_greenfoot, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fdark_castle%23hard%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: sub(0-0-0), dart(0-0-0), spike(0-2-3), druid(0-1-4), alchemist(4-2-0), village(2-2-0)"><i>supported, Obyn_greenfoot, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fdark_castle%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)"><i>with MK, Sauda, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a><br><br><a href="playthroughs%2Fdark_castle%23primary_only%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: tack(4-0-2), boomerang(3-0-2), dart(0-2-4)"><i>supported, Sauda, primary monkeys only, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fdark_castle%23primary_only%231920x1080.btd6" title="required monkeys: boomerang(4-0-2), dart(0-2-4)">with MK, Sauda, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a><br><br><a href="playthroughs%2Fdark_castle%23primary_only%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: tack(4-0-2), boomerang(3-0-2), dart(0-2-4)">supported, Sauda, primary monkeys only, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fdark_castle%23chimps%232560x1440%23noMK%23noLL.btd6" title="required monkeys: dart(0-0-2), sub(2-0-3), alchemist(4-2-0), super(3-0-2), village(2-0-2), spike(3-2-5), sniper(4-0-2), boomerang(0-2-4), glue(0-1-3), mortar(0-0-4)"><i>supported, Obyn_greenfoot, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fdark_castle%23hard%232560x1440%23noMK%23noLLwMK.btd6" title="required monkeys: sub(0-0-0), dart(0-0-0), spike(0-2-3), druid(0-1-4), alchemist(4-2-0), village(2-2-0)"><i>supported, Obyn_greenfoot, (*), native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1936,8 +1955,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>Muddy puddles</th>
-		<td><a href="playthroughs%2Fmuddy_puddles%23hard%232560x1440.btd6" title="required monkeys: buccaneer(4-2-0), sub(2-0-4), village(0-2-0), heli(4-0-2), tack(4-0-2), wizard(4-2-0), spike(3-2-0)"><i>with MK, Psi, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fmuddy_puddles%23hard%232560x1440.btd6" title="required monkeys: buccaneer(4-2-0), sub(2-0-4), village(0-2-0), heli(4-0-2), tack(4-0-2), wizard(4-2-0), spike(3-2-0)"><i>with MK, Psi, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fmuddy_puddles%23primary_only%231920x1080.btd6" title="required monkeys: dart(0-3-2), desperado(4-2-0), boomerang(4-0-2)"><i>with MK, Psi, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fmuddy_puddles%23primary_only%231920x1080.btd6" title="required monkeys: dart(0-3-2), desperado(4-2-0), boomerang(4-0-2)">with MK, Psi, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fmuddy_puddles%23hard%232560x1440.btd6" title="required monkeys: buccaneer(4-2-0), sub(2-0-4), village(0-2-0), heli(4-0-2), tack(4-0-2), wizard(4-2-0), spike(3-2-0)"><i>with MK, Psi, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>
@@ -1954,8 +1973,8 @@ An _italic_ listing means the corresponding playthrough is derived from a playth
 	</tr>
 	<tr>
 	<th>#Ouch</th>
-		<td><a href="playthroughs%2Fouch%23hard%232560x1440.btd6" title="required monkeys: engineer(4-2-0), village(2-2-0), heli(4-0-3), wizard(0-2-4), sniper(4-0-2)"><i>with MK, Psi, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
-		<td></td>
+		<td><a href="playthroughs%2Fouch%23hard%232560x1440.btd6" title="required monkeys: engineer(4-2-0), village(2-2-0), heli(4-0-3), wizard(0-2-4), sniper(4-0-2)"><i>with MK, Psi, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a><br><br><a href="playthroughs%2Fouch%23primary_only%231920x1080.btd6" title="required monkeys: dart(0-2-4), boomerang(4-0-2)"><i>with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</i></a></td>
+		<td><a href="playthroughs%2Fouch%23primary_only%231920x1080.btd6" title="required monkeys: dart(0-2-4), boomerang(4-0-2)">with MK, Quincy, primary monkeys only, *, native: 1920x1080, tested for: 1920x1080</a></td>
 		<td></td>
 		<td><a href="playthroughs%2Fouch%23hard%232560x1440.btd6" title="required monkeys: engineer(4-2-0), village(2-2-0), heli(4-0-3), wizard(0-2-4), sniper(4-0-2)"><i>with MK, Psi, *, native: 2560x1440, tested for: 2560x1440, 1920x1080</i></a></td>
 		<td></td>

@@ -1813,5 +1813,1047 @@
         "1920x1080": {
             "validation_result": true
         }
+    },
+    "playthroughs/monkey_meadow#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    302.0768702030182
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/in_the_loop#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    300.70526599884033
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/three_mines_round#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    301.068398475647
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/spa_pits#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    297.06311321258545
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/tinkerton#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    296.41524505615234
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/tree_stump#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    300.0046031475067
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/tcenter#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    310.41464352607727
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/middle_of_the_road#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    299.8489511013031
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/one_two_tree#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    313.1085350513458
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/scrapyard#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    294.5138576030731
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/the_cabin#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    382.5424470901489
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/resort#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    295.63386368751526
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/skates#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    322.83076000213623
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/lotus_island#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    313.9501166343689
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/candy_falls#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    297.04989767074585
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/winter_park#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 2,
+                "wins": 2,
+                "win_times": [
+                    293.991690158844,
+                    295.4729743003845
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/carved#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    303.9823911190033
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/park_path#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    315.39161348342896
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/alpine_run#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    313.28163409233093
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/frozen_over#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    298.09269165992737
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/cubism#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    306.9485945701599
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/four_circles#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    294.99736762046814
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/hedge#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    298.80676078796387
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/end_of_the_road#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    292.75498819351196
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/logs#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    301.40309166908264
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/lost_crevasse#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    293.9511947631836
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/luminous_cove#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    369.3012363910675
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/sulfur_springs#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    296.21018958091736
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/water_park#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    370.43358731269836
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/polyphemus#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    369.947696685791
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/covered_garden#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "easy": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    293.70519614219666
+                ]
+            },
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    293.1996247768402
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/quarry#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    363.3897545337677
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/quiet_street#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    329.92719864845276
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/bloonarius_prime#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    346.5577881336212
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/balance#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    342.2872245311737
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/encrypted#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    406.0045063495636
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/bazaar#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    364.7810113430023
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/adoras_temple#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    382.5898721218109
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/spring_spring#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    293.8890459537506
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/kartsndarts#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    293.13868856430054
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/moon_landing#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    355.671715259552
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/haunted#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    378.53744196891785
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/downstream#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    312.92228150367737
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/firing_range#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    416.38554787635803
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/cracked#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    314.090274810791
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/streambed#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    302.4117157459259
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/chutes#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    359.47351574897766
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/rake#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    341.5731244087219
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/spice_islands#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    306.4665491580963
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/sunset_gulch#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    320.16360878944397
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/enchanted_glade#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    366.0264811515808
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/last_resort#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "easy": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    271.14683270454407
+                ]
+            },
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    313.5718011856079
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/ancient_portal#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    298.06270265579224
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/castle_revenge#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    354.3176395893097
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/dark_path#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    329.0987026691437
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/erosion#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    352.5551714897156
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/midnight_mansion#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    333.672958612442
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/sunken_columns#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    296.03711771965027
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/x_factor#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    357.1428792476654
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/mesa#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    348.48206424713135
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/spillway#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    334.6780421733856
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/cargo#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    344.05070781707764
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/pats_pond#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": false,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    384.475811958313
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/peninsula#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    328.1813533306122
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/high_finance#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    344.0941562652588
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/another_brick#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    296.10301637649536
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/off_the_coast#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    309.5305001735687
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/cornfield#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    376.47250866889954
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/underground#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    319.68379521369934
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/ravine#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    335.701055765152
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/flooded_valley#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    323.92887115478516
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/infernal#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    346.25950288772583
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/bloody_puddles#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    328.8165953159332
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/workshop#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    314.9675278663635
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/quad#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    326.3121519088745
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/dark_castle#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    327.1002519130707
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/muddy_puddles#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    324.16323804855347
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/dark_dungeons#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    345.7713112831116
+                ]
+            }
+        },
+        "version": 51.0
+    },
+    "playthroughs/ouch#primary_only#1920x1080.btd6": {
+        "1920x1080": {
+            "validation_result": true,
+            "primary_only": {
+                "attempts": 1,
+                "wins": 1,
+                "win_times": [
+                    324.47871494293213
+                ]
+            }
+        },
+        "version": 51.0
     }
 }
